@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120" viewBox="0 0 320 120">
+  <rect width="320" height="120" rx="18" fill="#101a35"/>
+  <rect x="20" y="24" width="60" height="72" rx="8" fill="#ff9933"/>
+  <rect x="26" y="30" width="48" height="20" fill="#fff"/>
+  <rect x="26" y="56" width="48" height="34" fill="#138808"/>
+  <text x="98" y="55" font-size="20" fill="#18efff" font-family="Arial" font-weight="700">Digital India</text>
+  <text x="98" y="78" font-size="14" fill="#d4e8ff" font-family="Arial">Public Digital Infrastructure</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#09132a"/>
+  <circle cx="680" cy="110" r="52" fill="#18efff" opacity="0.35"/>
+  <circle cx="450" cy="300" r="86" fill="#0f7fd3"/>
+  <ellipse cx="450" cy="300" rx="180" ry="70" fill="none" stroke="#59ffac" stroke-width="3" opacity="0.6"/>
+  <ellipse cx="450" cy="300" rx="240" ry="96" fill="none" stroke="#18efff" stroke-width="2" opacity="0.45"/>
+  <circle cx="590" cy="262" r="8" fill="#59ffac"/>
+  <circle cx="282" cy="328" r="8" fill="#ff9966"/>
+  <text x="34" y="68" fill="#d8f2ff" font-size="34" font-family="Arial" font-weight="700">Space Command</text>
+</svg>

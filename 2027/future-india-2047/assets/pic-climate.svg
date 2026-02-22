@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#08192d"/>
+  <path d="M0 360c120-40 220-20 320 10s200 40 300 10 180-30 280 10v130H0z" fill="#135f95"/>
+  <path d="M0 390c140-30 250 0 360 20s220 25 320 0 150-20 220 5v105H0z" fill="#0d4974"/>
+  <circle cx="170" cy="180" r="70" fill="#59ffac" opacity="0.25"/>
+  <circle cx="340" cy="150" r="50" fill="#1fe8ff" opacity="0.2"/>
+  <text x="34" y="68" fill="#d8f2ff" font-size="34" font-family="Arial" font-weight="700">Climate & Water Mission</text>
+</svg>

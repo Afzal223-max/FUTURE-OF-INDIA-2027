@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future India 2047</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader" class="loader-screen">
+    <div class="flag-loader">
+      <span class="band saffron"></span>
+      <span class="band white"></span>
+      <span class="band green"></span>
+      <div class="chakra"></div>
+      <span class="year">2047</span>
+    </div>
+  </div>
+
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="topbar glass" id="top">
+    <a class="brand" href="#top">Future India <span>2047</span></a>
+    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a class="nav-link" href="#vision">Vision</a>
+      <a class="nav-link" href="#map">Map</a>
+      <a class="nav-link" href="#growth">Growth</a>
+      <a class="nav-link" href="#constitution">Constitution</a>
+      <a class="nav-link" href="#digitalTwin">Digital Twin</a>
+      <a class="nav-link" href="#space">Space</a>
+      <a class="nav-link" href="#bonus">Bonus</a>
+    </nav>
+  </header>
+
+  <div class="quick-nav glass" id="quickNav">
+    <a href="#innovationHeatmap">21 Heatmap</a>
+    <a href="#digitalRupee">22 eRupee</a>
+    <a href="#skillLab">23 Skill Lab</a>
+    <a href="#smartHospital">24 Hospital</a>
+    <a href="#infraGrowth">25 Infra</a>
+    <a href="#defenseTech">26 Defense</a>
+    <a href="#foodSystem">27 Food</a>
+    <a href="#aiGovernance">28 Governance</a>
+    <a href="#docMode">29 Documentary</a>
+    <a href="#globalRanking">30 Ranking</a>
+    <a href="#constructionLab">31 Construction</a>
+    <a href="#oceanEconomy">32 Ocean</a>
+    <a href="#ruralCoverage">33 Rural Net</a>
+    <a href="#hydrogenVision">34 Hydrogen</a>
+    <a href="#spaceTourism">35 Tourism</a>
+    <a href="#biotechHub">36 Biotech</a>
+    <a href="#policyCalc">37 Policy Calc</a>
+    <a href="#strategyGame">38 Strategy</a>
+    <a href="#arvr">39 AR/VR</a>
+    <a href="#missionTracker">40 Tracker</a>
+    <a href="#citizenPortal">41 Citizen</a>
+    <a href="#realtimeData">42 Data</a>
+    <a href="#secureDashboard">44 Dashboard</a>
+    <a href="#globalCollab">45 Global</a>
+    <a href="#achievementWall">46 Wall</a>
+    <a href="#feedbackAI">49 Feedback</a>
+    <a href="#sandboxIndia">50 Sandbox</a>
+  </div>
+
+  <main>
+    <section class="hero reveal parallax" id="vision" data-parallax="16">
+      <p class="eyebrow" data-i18n="eyebrow">Viksit Bharat Mission</p>
+      <h1 data-i18n="hero_title">Future India <span>Vision 2047</span></h1>
+      <p class="subtitle" data-i18n="hero_sub">A premium immersive command interface for smart governance, innovation economy, resilient infrastructure, and inclusive growth by 2047.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#growth">Launch Simulator</a>
+        <button id="narrationBtn" class="btn btn-ghost" type="button">Voice Intro</button>
+        <button id="musicBtn" class="btn btn-ghost" type="button">Anthem Ambient</button>
+        <button id="themeToggle" class="btn btn-ghost" type="button">Dark/Light</button>
+      </div>
+      <div class="controls-row glass">
+        <label>
+          Language:
+          <select id="languageSwitch">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+            <option value="bn">Bengali</option>
+            <option value="mr">Marathi</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="reveal" id="branding">
+      <div class="section-head">
+        <h2>National Logos & Visual Gallery</h2>
+        <p>Key initiative marks and concept visuals for Future India 2047.</p>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card logo-card"><img src="assets/logo-viksit.svg" alt="Viksit Bharat 2047 logo" /></article>
+        <article class="glass card logo-card"><img src="assets/logo-digital-india.svg" alt="Digital India inspired logo" /></article>
+        <article class="glass card logo-card"><img src="assets/logo-space.svg" alt="Space mission inspired logo" /></article>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card pic-card"><img src="assets/pic-smart-city.svg" alt="Smart city concept illustration" /></article>
+        <article class="glass card pic-card"><img src="assets/pic-space.svg" alt="Space command concept illustration" /></article>
+        <article class="glass card pic-card"><img src="assets/pic-climate.svg" alt="Climate mission concept illustration" /></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="attribution">
+      <div class="glass card attribution-card">
+        <h3>Who Articulated Viksit Bharat 2047?</h3>
+        <p>
+          The “Viksit Bharat 2047” vision was publicly articulated by Prime Minister Narendra Modi in Independence Day addresses,
+          including August 15, 2023 from the Red Fort, as a long-term national development mission.
+        </p>
+      </div>
+    </section>
+
+    <section class="reveal" id="constitution">
+      <div class="section-head">
+        <h2>1. Constitution 2047 Interactive Hub</h2>
+        <p>Digital constitution explorer inspired by constitutional values.</p>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card">
+          <h3>Fundamental Rights Cards</h3>
+          <div id="rightsCards" class="mini-grid">
+            <button class="mini-btn" data-right="Equality">Equality</button>
+            <button class="mini-btn" data-right="Freedom">Freedom</button>
+            <button class="mini-btn" data-right="Justice">Justice</button>
+            <button class="mini-btn" data-right="Education">Education</button>
+          </div>
+          <p id="rightInfo">Click a right to view 2047 civic projection.</p>
+        </article>
+        <article class="glass card">
+          <h3>Amendment Timeline</h3>
+          <input type="range" id="amendRange" min="1" max="130" value="1" />
+          <p>Amendment #<strong id="amendValue">1</strong></p>
+          <p id="amendInfo">Constitution evolves with democratic safeguards and modern governance needs.</p>
+        </article>
+        <article class="glass card">
+          <h3>Governance Simulator</h3>
+          <select id="govMode">
+            <option value="civic-ai">Civic AI Governance</option>
+            <option value="federal-data">Federal Data Mesh</option>
+            <option value="digital-justice">Digital Justice Grid</option>
+          </select>
+          <p id="govOutput">Policy efficiency index: 84/100</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="map-section reveal" id="map">
+      <div class="section-head">
+        <h2>2. Interactive 3D India Map</h2>
+        <p>Hover state clusters for future data, click for smart city vision popup.</p>
+      </div>
+      <div class="map-layout">
+        <div class="map-wrap glass">
+          <svg class="india-grid" viewBox="0 0 560 620" role="img" aria-label="Interactive India state map">
+            <defs>
+              <linearGradient id="stateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#13f0ff" />
+                <stop offset="100%" stop-color="#5eff9f" />
+              </linearGradient>
+            </defs>
+            <path class="india-state active" d="M240 50l72 0 0 52-72 0z" data-state="New Delhi" data-focus="AI Governance + Mobility" data-detail="Adaptive traffic, digital service stack, and command-grade city intelligence." data-growth="+220% civic automation" />
+            <path class="india-state" d="M122 210l136 0 0 94-136 0z" data-state="Mumbai" data-focus="Fintech + Port Intelligence" data-detail="Autonomous cargo, digital rupee trade, and resilient coast operations." data-growth="+300% tech exports" />
+            <path class="india-state" d="M226 342l122 0 0 100-122 0z" data-state="Bengaluru" data-focus="Deep Tech + AI" data-detail="Semiconductor design, robotics, and research ecosystem scaling." data-growth="+360% deep-tech jobs" />
+            <path class="india-state" d="M308 150l94 0 0 70-94 0z" data-state="Hyderabad" data-focus="BioAI + Defense" data-detail="Health analytics, biotech, and secure autonomous systems." data-growth="+280% biotech" />
+            <path class="india-state" d="M100 300l100 0 0 65-100 0z" data-state="Ahmedabad" data-focus="Hyperloop + Logistics" data-detail="Fast freight, EV roadways, and smart toll AI corridors." data-growth="+250% logistics index" />
+          </svg>
+          <div class="city-dot mumbai" title="Mumbai"></div>
+          <div class="city-dot bengaluru" title="Bengaluru"></div>
+          <div class="city-dot hyderabad" title="Hyderabad"></div>
+          <div class="city-dot delhi" title="New Delhi"></div>
+          <div id="stateTooltip" class="state-tooltip"></div>
+        </div>
+        <aside class="map-info glass" id="mapInfo">
+          <h3>New Delhi</h3>
+          <p class="focus">AI Governance + Mobility</p>
+          <p>Adaptive traffic, digital service stack, and command-grade city intelligence.</p>
+          <small>+220% civic automation</small>
+        </aside>
+      </div>
+      <div class="globe-card glass">
+        <div class="globe-head">
+          <h3>Advanced Globe</h3>
+          <p>Three.js rotating globe with India pulse marker.</p>
+        </div>
+        <div id="globeContainer" class="globe"></div>
+      </div>
+    </section>
+
+    <section class="reveal" id="digitalTwin">
+      <div class="section-head">
+        <h2>3. Digital Twin of India</h2>
+        <p>Traffic heatmaps, pollution, energy, smart grid controls, and city health index.</p>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card">
+          <h3>Twin Heatmap</h3>
+          <canvas id="twinHeatmap" width="360" height="210"></canvas>
+        </article>
+        <article class="glass card">
+          <h3>Smart Grid Control</h3>
+          <label>Load Balance <input type="range" id="gridLoad" min="0" max="100" value="62" /></label>
+          <label>Storage <input type="range" id="gridStore" min="0" max="100" value="54" /></label>
+          <p id="gridStatus">City Health Index: 78/100</p>
+        </article>
+        <article class="glass card">
+          <h3>Live Urban Metrics</h3>
+          <p>Traffic: <strong id="trafficVal">64</strong>%</p>
+          <p>Pollution: <strong id="pollutionVal">39</strong> AQI Score</p>
+          <p>Energy Use: <strong id="energyUseVal">71</strong>%</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal" id="transport">
+      <div class="section-head">
+        <h2>4. Hyperloop & Transport 2047</h2>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card">
+          <h3>High-Speed Rail</h3>
+          <div class="rail-track"><span class="rail-train"></span></div>
+        </article>
+        <article class="glass card">
+          <h3>Electric Highways + Smart Toll AI</h3>
+          <p id="tollStatus">Toll AI throughput: 92 vehicles/min</p>
+        </article>
+        <article class="glass card">
+          <h3>Autonomous Bus Simulation</h3>
+          <div class="bus-lane"><span class="bus"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal" id="healthtech">
+      <div class="section-head"><h2>5. HealthTech 2047</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>AI Surgery Robot</h3><div class="robot-arm"></div></article>
+        <article class="glass card"><h3>Wearable Dashboard</h3><p>Pulse: <strong id="pulseVal">72</strong></p><p>Oxygen: <strong id="oxyVal">98</strong>%</p></article>
+        <article class="glass card"><h3>Telemedicine + Disease AI</h3><p id="diseasePred">Risk forecast: Low (12%)</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="agritech">
+      <div class="section-head"><h2>6. AgriTech Innovation Lab</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Soil Scanner</h3><p>Nitrogen Index: <strong id="soilVal">68</strong></p></article>
+        <article class="glass card"><h3>Weather AI</h3><p id="weatherVal">Forecast: Balanced Rainfall</p></article>
+        <article class="glass card">
+          <h3>Crop Yield Simulator</h3>
+          <input type="range" id="cropRange" min="1" max="100" value="40" />
+          <p>Projected Yield: <strong id="cropYield">4.8</strong> ton/hectare</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal" id="water">
+      <div class="section-head"><h2>7. Water Management System</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>River Rejuvenation</h3><progress id="riverProgress" value="58" max="100"></progress></article>
+        <article class="glass card"><h3>Smart Dam Control</h3><input type="range" id="damRange" min="0" max="100" value="63" /><p id="damStatus">Dam release stability: Optimal</p></article>
+        <article class="glass card"><h3>Rainwater Harvesting Map</h3><p>Mission progress: <strong id="waterMission">61%</strong></p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="global">
+      <div class="section-head"><h2>8. Global Influence Map</h2></div>
+      <div class="glass card">
+        <svg id="worldMap" viewBox="0 0 900 360" aria-label="world map">
+          <rect x="10" y="20" width="880" height="320" rx="16"></rect>
+          <circle class="partner india" cx="520" cy="185" r="8" data-partner="India Hub"></circle>
+          <circle class="partner" cx="240" cy="160" r="6" data-partner="EU Trade"></circle>
+          <circle class="partner" cx="700" cy="170" r="6" data-partner="APAC Tech"></circle>
+          <circle class="partner" cx="180" cy="210" r="6" data-partner="US Collaboration"></circle>
+          <circle class="partner" cx="580" cy="120" r="6" data-partner="Space Alliance"></circle>
+        </svg>
+        <p id="partnerInfo">Select a partner node to inspect collaboration.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="youth">
+      <div class="section-head"><h2>9. Youth Innovation Portal</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Startup Pitch</h3><form id="ideaForm"><input id="ideaInput" placeholder="Submit your idea" /><button class="mini-btn" type="submit">Submit</button></form><ul id="ideaList"></ul></article>
+        <article class="glass card"><h3>Innovation Leaderboard</h3><p id="innovationScore">Innovation Score: 0</p></article>
+        <article class="glass card"><h3>Virtual Hackathon</h3><button id="hackathonBtn" class="btn btn-primary" type="button">Simulate Hackathon</button><p id="hackathonOut">Team status idle.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="timeline">
+      <div class="section-head"><h2>10. Bharat Achievement Timeline</h2></div>
+      <div class="glass card">
+        <input type="range" id="timelineRange" min="1947" max="2047" value="1947" />
+        <p>Year: <strong id="timelineYear">1947</strong></p>
+        <p id="timelineEvent">Independence and constitutional nation-building phase.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="satellite">
+      <div class="section-head"><h2>11. Satellite Live Orbit Visualizer</h2></div>
+      <div class="glass card"><canvas id="satelliteCanvas" width="960" height="280"></canvas></div>
+    </section>
+
+    <section class="reveal" id="cyber">
+      <div class="section-head"><h2>12. Cyber Security Command Center</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Threat Detection</h3><p id="threatLevel">Threat Level: Medium</p></article>
+        <article class="glass card"><h3>Data Protection AI</h3><p id="dataShield">Shield Integrity: 91%</p></article>
+        <article class="glass card"><h3>Digital Safety Module</h3><p>Citizens trained: <strong id="safetyUsers">2.1M</strong></p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="forest">
+      <div class="section-head"><h2>13. Smart Forest Monitoring</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Tree Plantation Counter</h3><p id="treeCount">1,250,000</p><button id="plantTreeBtn" class="mini-btn" type="button">Plant 1,000</button></article>
+        <article class="glass card"><h3>Wildlife AI</h3><p>Poaching alert response: 96%</p></article>
+        <article class="glass card"><h3>Biodiversity Heatmap</h3><canvas id="bioCanvas" width="280" height="170"></canvas></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="growth">
+      <div class="section-head">
+        <h2>14. Live Growth Simulator</h2>
+        <p>Move timeline from 2023 to 2047 and watch key systems update.</p>
+      </div>
+      <div class="simulator glass">
+        <label for="yearRange">Year: <strong id="yearValue">2023</strong></label>
+        <input type="range" id="yearRange" min="2023" max="2047" value="2023" />
+        <div class="metrics-row">
+          <div><span id="gdpValue">$3.4T</span><small>GDP</small></div>
+          <div><span id="popValue">1.42B</span><small>Population</small></div>
+          <div><span id="litValue">77%</span><small>Literacy</small></div>
+          <div><span id="expValue">$770B</span><small>Exports</small></div>
+          <div><span id="defValue">45</span><small>Defense Tech Index</small></div>
+        </div>
+        <canvas id="growthChart" width="1000" height="260"></canvas>
+      </div>
+    </section>
+
+    <section class="reveal" id="builder2047">
+      <div class="section-head"><h2>15. Build Your Own 2047 India</h2></div>
+      <div class="glass card">
+        <div class="mini-grid">
+          <label>Budget <input id="budgetInput" type="range" min="100" max="1000" value="550" /></label>
+          <label>Energy <select id="energyType"><option>Solar</option><option>Wind</option><option>Hydrogen</option></select></label>
+          <label>Education <select id="eduModel"><option>AI Classroom</option><option>Hybrid Skills</option><option>Rural First</option></select></label>
+          <label>Tech Level <input id="techLevel" type="range" min="1" max="10" value="7" /></label>
+        </div>
+        <button id="buildBtn" class="btn btn-primary" type="button">Generate Nation Model</button>
+        <p id="buildOutput">Growth prediction, happiness index, and GDP impact will appear here.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="educationRev">
+      <div class="section-head"><h2>16. Education Revolution Simulator</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Skill Curriculum</h3><p id="skillCurr">Skill adoption: 63%</p></article>
+        <article class="glass card"><h3>AI Classroom</h3><p id="aiClass">AI classroom penetration: 58%</p></article>
+        <article class="glass card"><h3>Rural Digital Reach</h3><input id="ruralRange" type="range" min="30" max="100" value="62" /><p id="ruralOut">Reach: 62%</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="translator">
+      <div class="section-head"><h2>17. Regional Language AI Translator</h2></div>
+      <div class="glass card">
+        <p id="translateSource">Future India 2047 builds innovation, equality, and sustainability for every citizen.</p>
+        <select id="translateLang">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="ta">Tamil</option>
+          <option value="bn">Bengali</option>
+          <option value="mr">Marathi</option>
+        </select>
+        <p id="translateOut">Translation output appears here.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="voiceControl">
+      <div class="section-head"><h2>Voice Command Control</h2></div>
+      <div class="voice-box glass">
+        <button id="voiceCmdBtn" class="btn btn-primary" type="button">Start Voice Command</button>
+        <p id="voiceStatus">Voice mode idle.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="disaster">
+      <div class="section-head"><h2>18. Disaster Response AI</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Earthquake Alert</h3><button class="mini-btn disaster-btn" data-type="earthquake" type="button">Simulate</button></article>
+        <article class="glass card"><h3>Flood Rescue Drones</h3><button class="mini-btn disaster-btn" data-type="flood" type="button">Deploy</button></article>
+        <article class="glass card"><h3>Emergency Response</h3><p id="disasterOut">No active emergency.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="energyRoom">
+      <div class="section-head"><h2>19. Energy Control Room</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Solar Grid</h3><progress id="solarProg" value="64" max="100"></progress></article>
+        <article class="glass card"><h3>Wind Farm</h3><progress id="windProg" value="49" max="100"></progress></article>
+        <article class="glass card"><h3>Hydrogen Fuel</h3><progress id="hydrogenProg" value="38" max="100"></progress><p id="powerAi">Power AI routing: Stable</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="space">
+      <div class="section-head">
+        <h2>20. Space Command + Space Colony Vision</h2>
+      </div>
+      <div class="space-grid">
+        <div class="rocket-zone glass">
+          <div class="rocket-launchpad">
+            <div class="rocket" id="rocket"></div>
+            <div class="smoke"></div>
+          </div>
+          <button id="launchBtn" class="btn btn-primary" type="button">Initiate Launch</button>
+        </div>
+        <div class="orbit-zone glass">
+          <canvas id="orbitCanvas" width="460" height="260"></canvas>
+          <p class="small-note">Satellite tracking and Mars transfer simulation</p>
+        </div>
+      </div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Lunar Base Concept</h3><p>Autonomous habitat, in-situ resource processing, and remote maintenance robots.</p></article>
+        <article class="glass card"><h3>Mars Research Lab</h3><p>Bio-regeneration and low-gravity experimentation module.</p></article>
+        <article class="glass card"><h3>Space Tourism Preview</h3><p>Civilian orbital trips with safety-first mission AI.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="mobileApp">
+      <div class="section-head"><h2>21. Mobile App Preview</h2></div>
+      <div class="tri-grid">
+        <article class="glass card">
+          <h3>App Interface Mockup</h3>
+          <div class="phone-mock">
+            <div class="phone-head">Future India App</div>
+            <div class="phone-card">GDP Live</div>
+            <div class="phone-card">City Alerts</div>
+            <div class="phone-card">Citizen AI</div>
+          </div>
+        </article>
+        <article class="glass card"><h3>Download</h3><button id="downloadBtn" class="btn btn-primary" type="button">Download Future India 2047 App</button></article>
+        <article class="glass card"><h3>Push Notification Demo</h3><button id="notifyBtn" class="btn btn-ghost" type="button">Send Demo Notification</button><p id="notifyOut">No notification yet.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="bonus">
+      <div class="section-head"><h2>Bonus Ultra Features</h2></div>
+      <div class="game-grid">
+        <article class="glass card">
+          <h3>India Quiz + Leaderboard + Badges</h3>
+          <p id="quizQ">Question loading...</p>
+          <div id="quizOptions" class="quiz-options"></div>
+          <p>Score: <strong id="quizScore">0</strong></p>
+          <p>Leaderboard: <span id="leaderboard">You - 0 pts</span></p>
+          <p id="badgeOut">Badge: Emerging Visionary</p>
+        </article>
+        <article class="glass card">
+          <h3>2047 Vision Pledge</h3>
+          <form id="pledgeForm">
+            <input id="pledgeName" placeholder="Your name" />
+            <button class="mini-btn" type="submit">Take Pledge</button>
+          </form>
+          <p id="pledgeOut">No pledge submitted yet.</p>
+        </article>
+        <article class="glass card">
+          <h3>User Login + Analytics</h3>
+          <form id="loginForm">
+            <input id="loginUser" placeholder="Username" />
+            <input id="loginPass" placeholder="Password" type="password" />
+            <button class="mini-btn" type="submit">Login</button>
+          </form>
+          <p id="loginOut">Not logged in.</p>
+          <canvas id="analyticsCanvas" width="280" height="140"></canvas>
+        </article>
+      </div>
+    </section>
+
+    <section class="reveal" id="innovationHeatmap">
+      <div class="section-head"><h2>21. India Innovation Heatmap</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><canvas id="innovationMapCanvas" width="320" height="190"></canvas></article>
+        <article class="glass card"><h3>Startup Density</h3><p id="startupDensity">Bengaluru: High</p><p>Mumbai: High</p><p>Hyderabad: High</p></article>
+        <article class="glass card"><h3>Future Silicon Valley of India</h3><p>Bengaluru leads deep-tech, semiconductor design, AI systems, and startup scale.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="digitalRupee">
+      <div class="section-head"><h2>22. Digital Rupee Simulator</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><canvas id="rupeeLedgerCanvas" width="320" height="190"></canvas></article>
+        <article class="glass card">
+          <h3>Smart Transaction</h3>
+          <input id="txnFrom" placeholder="From wallet" />
+          <input id="txnTo" placeholder="To wallet" />
+          <input id="txnAmt" placeholder="Amount" type="number" />
+          <button id="txnBtn" class="mini-btn" type="button">Execute Transaction</button>
+          <p id="txnOut">No transaction yet.</p>
+        </article>
+        <article class="glass card"><h3>AI Tax Automation</h3><p id="taxOut">Estimated smart tax settlement: Ready</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="skillLab">
+      <div class="section-head"><h2>23. Skill India 2047 Lab</h2></div>
+      <div class="tri-grid">
+        <article class="glass card">
+          <h3>Career Skill Roadmap</h3>
+          <select id="skillPath"><option>AI Engineer</option><option>Space Analyst</option><option>Green Energy Expert</option></select>
+          <button id="skillRoadmapBtn" class="mini-btn" type="button">Generate Roadmap</button>
+          <p id="skillRoadmapOut">Roadmap will appear here.</p>
+        </article>
+        <article class="glass card"><h3>AI Skill Gap Analysis</h3><p id="skillGapOut">Skill gap: 32%</p></article>
+        <article class="glass card"><h3>Future Job Demand Heat Chart</h3><canvas id="skillHeatCanvas" width="320" height="190"></canvas></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="smartHospital">
+      <div class="section-head"><h2>24. Smart Hospital Dashboard</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>AI Diagnosis</h3><p id="diagOut">Diagnosis confidence: 94%</p></article>
+        <article class="glass card"><h3>Robot Surgery</h3><div class="robot-arm"></div><p id="surgeryOut">Robot arm calibrated.</p></article>
+        <article class="glass card"><h3>Patient + Drone Monitoring</h3><p>Heart: <strong id="patientHeart">74</strong></p><p>Drone meds ETA: <strong id="medDroneEta">07</strong> min</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="infraGrowth">
+      <div class="section-head"><h2>25. Infrastructure Growth Simulator</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Smart Highways</h3><p id="infraHighway">Coverage: 68%</p></article>
+        <article class="glass card"><h3>River Linking + Underwater Metro</h3><p id="infraRiver">Progress: 52%</p></article>
+        <article class="glass card"><h3>Floating Solar Farms</h3><p id="infraSolar">Output Index: 61</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="defenseTech">
+      <div class="section-head"><h2>26. Defense Tech Visualizer</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>AI Radar</h3><canvas id="radarCanvas" width="320" height="190"></canvas></article>
+        <article class="glass card"><h3>Drone Swarm</h3><p id="swarmOut">Swarm readiness: 88%</p></article>
+        <article class="glass card"><h3>Cyber Shield</h3><p id="cyberShieldOut">Shield status: Active</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="foodSystem">
+      <div class="section-head"><h2>27. Future Food System</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Vertical Farming</h3><p id="verticalFarmOut">Tower productivity: 72%</p></article>
+        <article class="glass card"><h3>Hydroponic Lab</h3><p id="hydroponicOut">Nutrient efficiency: 89%</p></article>
+        <article class="glass card"><h3>Smart Food Supply Chain</h3><p id="foodSupplyOut">Waste reduction: 41%</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="aiGovernance">
+      <div class="section-head"><h2>28. AI Governance Panel</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>E-Voting Demo</h3><button id="voteBtn" class="mini-btn" type="button">Cast Demo Vote</button><p id="voteOut">Votes recorded: 0</p></article>
+        <article class="glass card"><h3>Corruption Reduction Tracker</h3><p id="corruptionOut">Reduction score: 44%</p></article>
+        <article class="glass card"><h3>Policy Simulator</h3><select id="policySelect"><option>Education Boost</option><option>Green Energy Push</option><option>Tech Manufacturing</option></select><p id="policyOut">Growth impact will appear.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="docMode">
+      <div class="section-head"><h2>29. 2047 Documentary Mode</h2></div>
+      <div class="glass card">
+        <div id="docStory" class="doc-story" data-story>
+          <p data-year="1947">1947: Independence and nation building begin.</p>
+          <p data-year="1991">1991: Economic reform and global integration accelerate.</p>
+          <p data-year="2023">2023: Digital public infrastructure reaches scale.</p>
+          <p data-year="2047">2047: Viksit Bharat vision of inclusive prosperity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reveal" id="globalRanking">
+      <div class="section-head"><h2>30. India Global Ranking Dashboard</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>GDP</h3><div class="rank-bar"><span id="rankGdp"></span></div></article>
+        <article class="glass card"><h3>Innovation</h3><div class="rank-bar"><span id="rankInnovation"></span></div></article>
+        <article class="glass card"><h3>Education</h3><div class="rank-bar"><span id="rankEducation"></span></div></article>
+        <article class="glass card"><h3>Space Tech</h3><div class="rank-bar"><span id="rankSpace"></span></div></article>
+        <article class="glass card"><h3>Clean Energy</h3><div class="rank-bar"><span id="rankEnergy"></span></div></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="constructionLab">
+      <div class="section-head"><h2>31. Smart Construction Lab</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>3D Printed Housing</h3><p id="houseOut">Build time reduced 46%</p></article>
+        <article class="glass card"><h3>Green Cement</h3><p id="cementOut">Carbon intensity down 37%</p></article>
+        <article class="glass card"><h3>Earthquake Smart Buildings</h3><p id="quakeOut">Resilience index: 91/100</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="oceanEconomy">
+      <div class="section-head"><h2>32. Ocean Economy Section</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Deep Sea Mining</h3><p id="seaMiningOut">Resource mission status: Pilot</p></article>
+        <article class="glass card"><h3>Marine Biodiversity</h3><p id="marineOut">Protection index: 73%</p></article>
+        <article class="glass card"><h3>Smart Coastal Cities</h3><p id="coastalOut">Coastal resilience score: 82</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="ruralCoverage">
+      <div class="section-head"><h2>33. Rural Internet Coverage Map</h2></div>
+      <div class="glass card"><canvas id="ruralCoverageCanvas" width="960" height="220"></canvas><p id="ruralCoverageOut">Coverage simulation: 5G/6G progress active</p></div>
+    </section>
+
+    <section class="reveal" id="hydrogenVision">
+      <div class="section-head"><h2>34. Hydrogen Energy Vision</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Green Hydrogen Plant</h3><progress id="h2Plant" value="42" max="100"></progress></article>
+        <article class="glass card"><h3>EV Charging Grid</h3><progress id="evGrid" value="58" max="100"></progress></article>
+        <article class="glass card"><h3>Distribution AI</h3><p id="h2Out">Hydrogen routing: Optimizing</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="spaceTourism">
+      <div class="section-head"><h2>35. India Space Tourism Preview</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Ticket Booking UI</h3><input id="spaceName" placeholder="Name" /><select id="spaceClass"><option>Orbital Tour</option><option>Lunar Flyby</option></select><button id="bookSpaceBtn" class="mini-btn" type="button">Book</button><p id="spaceBookOut">No booking yet.</p></article>
+        <article class="glass card"><h3>Space Hotel Concept</h3><p id="spaceHotelOut">Habitat capacity: 120 guests</p></article>
+        <article class="glass card"><img src="assets/pic-space.svg" alt="Space tourism concept visual" /></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="biotechHub">
+      <div class="section-head"><h2>36. Biotech & Research Hub</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Genome Research</h3><p id="genomeOut">Sequencing throughput: 3.4M samples</p></article>
+        <article class="glass card"><h3>Vaccine Innovation</h3><p id="vaccineOut">Candidate pipelines: 26</p></article>
+        <article class="glass card"><h3>Smart Lab UI</h3><canvas id="biotechCanvas" width="320" height="190"></canvas></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="policyCalc">
+      <div class="section-head"><h2>37. Policy Impact Calculator</h2></div>
+      <div class="glass card">
+        <div class="mini-grid">
+          <label>Education Budget<input id="policyEdu" type="range" min="0" max="100" value="50" /></label>
+          <label>Defense Budget<input id="policyDef" type="range" min="0" max="100" value="50" /></label>
+          <label>Tech Investment<input id="policyTech" type="range" min="0" max="100" value="50" /></label>
+        </div>
+        <p id="policyCalcOut">GDP, happiness, and innovation output will appear here.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="strategyGame">
+      <div class="section-head"><h2>38. India 2047 Strategy Game</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><button class="mini-btn game-btn" data-act="economy" type="button">Invest Economy</button></article>
+        <article class="glass card"><button class="mini-btn game-btn" data-act="pollution" type="button">Control Pollution</button></article>
+        <article class="glass card"><button class="mini-btn game-btn" data-act="tech" type="button">Boost Tech</button></article>
+      </div>
+      <div class="glass card"><p id="gameState">Economy: 50 | Pollution: 50 | Tech: 50 | Happiness: 50</p></div>
+    </section>
+
+    <section class="reveal" id="arvr">
+      <div class="section-head"><h2>39. AR/VR Experience</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><button id="smartCity3dBtn" class="mini-btn" type="button">View Smart City in 3D</button><p id="smartCity3dOut">Preview idle</p></article>
+        <article class="glass card"><button id="vrClassBtn" class="mini-btn" type="button">VR Classroom Preview</button><p id="vrClassOut">Preview idle</p></article>
+        <article class="glass card"><button id="arMonumentBtn" class="mini-btn" type="button">AR Monument Viewer</button><p id="arMonumentOut">Preview idle</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="missionTracker">
+      <div class="section-head"><h2>40. India 2047 Mission Tracker</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Renewable Energy</h3><progress id="missionRenew" value="68" max="100"></progress></article>
+        <article class="glass card"><h3>Literacy</h3><progress id="missionLiteracy" value="82" max="100"></progress></article>
+        <article class="glass card"><h3>Poverty Reduction</h3><progress id="missionPoverty" value="59" max="100"></progress></article>
+        <article class="glass card"><h3>Startup Growth</h3><progress id="missionStartup" value="74" max="100"></progress></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="citizenPortal">
+      <div class="section-head"><h2>41. Citizen Contribution Portal</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Idea Submission</h3><form id="citizenIdeaForm"><input id="citizenIdeaInput" placeholder="Submit contribution idea" /><button class="mini-btn" type="submit">Submit</button></form></article>
+        <article class="glass card"><h3>Volunteer Registration</h3><form id="volunteerForm"><input id="volunteerName" placeholder="Your name" /><button class="mini-btn" type="submit">Register</button></form></article>
+        <article class="glass card"><h3>Digital Pledge Wall</h3><ul id="pledgeWall"></ul></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="realtimeData">
+      <div class="section-head"><h2>42. Real-Time Data Dashboard UI (Simulation)</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>Stock Market Growth</h3><p id="stockOut">Index: 10000</p></article>
+        <article class="glass card"><h3>Export-Import Tracker</h3><p id="tradeOut">Balance: +120B</p></article>
+        <article class="glass card"><h3>Smart Budget Monitor</h3><p id="budgetOut">Utilization: 64%</p></article>
+      </div>
+      <div class="glass card"><canvas id="realtimeCanvas" width="960" height="220"></canvas></div>
+    </section>
+
+    <section class="reveal" id="secureDashboard">
+      <div class="section-head"><h2>44. Secure Login + User Dashboard</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>User Profile</h3><p id="userProfileOut">Guest user</p></article>
+        <article class="glass card"><h3>Progress Tracking</h3><p id="progressOut">Module completion: 0%</p></article>
+        <article class="glass card"><h3>Saved Achievements</h3><p id="savedOut">No achievements saved.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="globalCollab">
+      <div class="section-head"><h2>45. India Global Collaboration Map</h2></div>
+      <div class="glass card">
+        <svg id="collabMap" viewBox="0 0 900 320">
+          <rect x="10" y="20" width="880" height="280" rx="16"></rect>
+          <circle class="collab india" cx="500" cy="170" r="9" data-collab="India Center"></circle>
+          <circle class="collab" cx="210" cy="145" r="7" data-collab="USA Partnership"></circle>
+          <circle class="collab" cx="640" cy="130" r="7" data-collab="Japan Partnership"></circle>
+          <circle class="collab" cx="300" cy="110" r="7" data-collab="EU Partnership"></circle>
+          <circle class="collab" cx="700" cy="190" r="7" data-collab="ASEAN Partnership"></circle>
+        </svg>
+        <p id="collabOut">Select a region node.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="achievementWall">
+      <div class="section-head"><h2>46. India Achievement Wall</h2></div>
+      <div class="tri-grid">
+        <article class="glass card"><h3>A. P. J. Abdul Kalam</h3><p>Missile and aerospace leadership, youth innovation inspiration.</p></article>
+        <article class="glass card"><h3>C. V. Raman</h3><p>Nobel-winning scientific contribution and research legacy.</p></article>
+        <article class="glass card"><h3>Homi J. Bhabha</h3><p>Foundational role in India’s atomic and advanced research programs.</p></article>
+      </div>
+    </section>
+
+    <section class="reveal" id="feedbackAI">
+      <div class="section-head"><h2>49. Smart Feedback AI</h2></div>
+      <div class="glass card">
+        <input id="feedbackInput" placeholder="Type your idea..." />
+        <button id="feedbackBtn" class="mini-btn" type="button">Get Feasibility Score</button>
+        <p id="feedbackOut">No score yet.</p>
+      </div>
+    </section>
+
+    <section class="reveal" id="sandboxIndia">
+      <div class="section-head"><h2>50. Design Your India Sandbox Mode</h2></div>
+      <div class="glass card">
+        <div class="mini-grid">
+          <label>Energy Source<select id="sbEnergy"><option>Solar</option><option>Hydrogen</option><option>Nuclear Mix</option></select></label>
+          <label>Transport<select id="sbTransport"><option>EV + Metro</option><option>Hyperloop</option><option>Autonomous Multimodal</option></select></label>
+          <label>Education<select id="sbEducation"><option>AI-First</option><option>Hybrid</option><option>Skill-Intensive</option></select></label>
+          <label>AI Integration<input id="sbAi" type="range" min="1" max="10" value="7" /></label>
+        </div>
+        <button id="sbGenerate" class="btn btn-primary" type="button">Generate Nation Scenario</button>
+        <p id="sbOut">Growth graph, pollution level and ranking will appear.</p>
+        <canvas id="sbCanvas" width="960" height="220"></canvas>
+      </div>
+    </section>
+
+    <section class="reveal" id="countdown">
+      <div class="section-head"><h2>Vision 2047 Countdown</h2></div>
+      <div class="countdown glass">
+        <div id="countdownValue" class="count-value">--</div>
+        <button id="fireworksBtn" class="btn btn-primary" type="button">Launch Fireworks</button>
+        <canvas id="fireworksCanvas" width="1000" height="260"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <div id="stateModal" class="modal" aria-hidden="true">
+    <div class="modal-card glass">
+      <button id="closeModal" class="close-btn" type="button">X</button>
+      <h3 id="modalState">State</h3>
+      <p id="modalFocus"></p>
+      <p id="modalDetail"></p>
+    </div>
+  </div>
+
+  <div id="authGate" class="auth-gate" aria-hidden="true">
+    <div class="auth-card glass">
+      <h3>Login/Signup Required To Continue</h3>
+      <p>You reached the protected half of the experience. Login or sign up to unlock all sections.</p>
+      <div class="auth-grid">
+        <form id="authLoginForm" class="auth-form">
+          <h4>Login</h4>
+          <input id="authLoginUser" placeholder="Username" required />
+          <input id="authLoginPass" type="password" placeholder="Password" required />
+          <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+        <form id="authSignupForm" class="auth-form">
+          <h4>Signup</h4>
+          <input id="authSignupName" placeholder="Full name" required />
+          <input id="authSignupUser" placeholder="Username" required />
+          <input id="authSignupPass" type="password" placeholder="Password" required />
+          <button class="btn btn-primary" type="submit">Sign Up</button>
+        </form>
+      </div>
+      <p id="authStatus">Not authenticated.</p>
+    </div>
+  </div>
+
+  <button id="chatToggle" class="chat-toggle" type="button">AI</button>
+  <div id="chatWidget" class="chat-widget glass">
+    <div class="chat-head">
+      <strong>Future India Bot</strong>
+      <button id="chatClose" type="button">X</button>
+    </div>
+    <div id="chatLog" class="chat-log">
+      <div class="msg bot">Namaste. Ask me about India 2047 vision, careers, tech, and quizzes.</div>
+    </div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Ask your question..." required />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>Made by 9th class student MD AFZAL from PM SHRI KV No 1 Kanchrapara | AI Vidya Setu 1.0 Hackathon National Level Participant</p>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.161.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

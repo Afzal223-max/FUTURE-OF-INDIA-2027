@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120" viewBox="0 0 320 120">
+  <rect width="320" height="120" rx="18" fill="#0c1a2f"/>
+  <path d="M56 26l16 44-16 24-16-24z" fill="#59ffac"/>
+  <circle cx="56" cy="62" r="8" fill="#0c1a2f"/>
+  <text x="96" y="54" font-size="20" fill="#eaf6ff" font-family="Arial" font-weight="700">ISRO Inspired</text>
+  <text x="96" y="78" font-size="14" fill="#9dc2e8" font-family="Arial">Space & Orbit Mission Systems</text>
+</svg>
